@@ -33,24 +33,20 @@ export default function Avenue() {
           <div className="header-left">
             <a href="tel:8010206000" className="header-link">
               <Phone size={16} />
-              <span>8010206000</span>
+              <span>9582591091</span>
             </a>
             <div className="header-item">
               <MapPin size={16} />
-              <span>F-74, Sector 88, Greater Faridabad</span>
+              <span>12th Avenue, Mathura Road, Sector 27, Faridabad</span>
             </div>
           </div>
           <div className="header-right">
             <a href="mailto:info@rps12thavenue.in" className="header-link">
               <Mail size={16} />
-              <span>info@rps12thavenue.in</span>
+              <span> Rpsrudrom12thavenue2@gmail.com
+</span>
             </a>
-            <div className="social-icons-top">
-              <a href="#" className="social-link"><Facebook size={18} /></a>
-              <a href="#" className="social-link"><Twitter size={18} /></a>
-              <a href="#" className="social-link"><Youtube size={18} /></a>
-              <a href="#" className="social-link"><Instagram size={18} /></a>
-            </div>
+          
           </div>
         </div>
       </div>
@@ -311,27 +307,12 @@ export default function Avenue() {
             
             <div className="footer-col">
               <h3>Call for Booking</h3>
-              <p>📞 +91 8010206000 / 8010305000</p>
-              <p>📍 F-74, Sector 88, Greater Faridabad, Haryana, 121002</p>
+              <p>📞 +91 9582591091
+</p>
+              <p>📍12th Avenue, Mathura Road, Sector 27, Faridabad</p>
             </div>
             
-            <div className="footer-col">
-              <h3>Social Media</h3>
-              <div className="social-icons">
-                <a href="#" className="social-icon facebook">
-                  <Facebook size={20} />
-                </a>
-                <a href="#" className="social-icon twitter">
-                  <Twitter size={20} />
-                </a>
-                <a href="#" className="social-icon youtube">
-                  <Youtube size={20} />
-                </a>
-                <a href="#" className="social-icon instagram">
-                  <Instagram size={20} />
-                </a>
-              </div>
-            </div>
+           
           </div>
           
           <div className="footer-bottom">
